@@ -342,6 +342,8 @@
       color: var(--c-areia);
       letter-spacing: 0.02em;
       white-space: nowrap;
+      text-decoration: none;
+      cursor: pointer;
     }
 
     .nav__links {
@@ -2478,9 +2480,8 @@
 <body>
 
   <nav class="nav">
-    <span class="nav__brand">Psicóloga Karol</span>
+    <a href="#hero" class="nav__brand">Psicóloga Karol</a>
     <ul class="nav__links">
-      <li><a href="#hero">Início</a></li>
       <li><a href="#identificacao">Identificação</a></li>
       <li><a href="#validacao">Culpa</a></li>
       <li><a href="#especializacao">Especialização</a></li>
@@ -2488,6 +2489,7 @@
       <li><a href="#como-funciona">Como Funciona</a></li>
       <li><a href="#desenvolvimento">O Futuro</a></li>
       <li><a href="#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
     </ul>
   </nav>
 
@@ -3021,7 +3023,7 @@
         var btnMapa = document.getElementById('map-btn-mapa');
         var btnStreet = document.getElementById('map-btn-street');
         var srcMapa = 'https://maps.google.com/maps?q=Rua%20Francisco%20Maiorana%2C%2003%2C%20Lagoa%20Nova%2C%20Natal%2C%20RN&t=m&z=17&output=embed';
-        var srcStreet = 'https://maps.google.com/maps?q=&layer=c&cbll=-5.825090,-35.208840&cbp=12,0,0,0,0&output=svembed';
+        var srcStreet = 'https://maps.google.com/maps?q=&layer=c&cbll=-5.8242508,-35.2085392&cbp=12,136.03,0,0,6.1&output=svembed';
         var on = { background: 'var(--c-terracota)', color: '#fff' };
         var off = { background: 'rgba(255,255,255,0.05)', color: 'rgba(255,255,255,0.6)' };
         function paint(btn, s) { btn.style.background = s.background; btn.style.color = s.color; }
@@ -3156,5 +3158,8 @@
 </body>
 
 </html>
+
+
+
 
 
