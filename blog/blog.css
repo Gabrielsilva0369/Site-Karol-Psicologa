@@ -201,6 +201,19 @@ img { max-width: 100%; display: block; }
   margin-top: 4px;
 }
 
+/* ─── RESPOSTA DIRETA (GEO) ─────────────────────── */
+.direct-answer {
+  background: rgba(184,69,0,0.06);
+  border-left: 3px solid var(--c-terracota);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  padding: 14px 20px;
+  margin: 2px 0 22px;
+  font-family: var(--f-corpo);
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(43,14,6,0.86);
+}
+
 /* ─── POST COVER IMAGE ──────────────────────────── */
 .post-cover {
   width: 100%;
@@ -310,4 +323,5 @@ img { max-width: 100%; display: block; }
 .post-cta__title { position: relative; font-family: var(--f-display); font-style: italic; font-weight: 700; font-size: 26px; color: var(--c-creme); line-height: 1.35; margin-bottom: 28px; }
 .post-cta__btn { position: relative; display: inline-flex; align-items: center; gap: 10px; background: var(--c-terracota); color: var(--c-creme); font-family: var(--f-corpo); font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; padding: 16px 34px; border-radius: var(--r-pill); transition: transform 0.2s, box-shadow 0.2s; }
 .post-cta__btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(184,69,0,0.45); }
+
 
