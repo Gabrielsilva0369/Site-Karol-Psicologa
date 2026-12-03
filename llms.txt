@@ -1,4 +1,4 @@
-# Psicóloga Karol Moreno
+﻿# Psicóloga Karol Moreno
 
 > Psicóloga especialista em Transtorno de Personalidade Borderline (TPB) e Terapia Comportamental Dialética (DBT). CRP 21/04956. Atendimento online para todo o Brasil e presencial em Natal/RN.
 
@@ -26,6 +26,12 @@ A profissional convive pessoalmente com o TPB, o que confere experiência vivida
 - [O que é o Transtorno de Personalidade Borderline (TPB)?](https://www.karolpsicologa.com.br/blog/o-que-e-borderline.html): Explica sinais, causas e o que a intensidade emocional significa no contexto do TPB, sem jargão clínico e sem julgamento.
 - [DBT: a terapia que ajuda a regular emoções intensas](https://www.karolpsicologa.com.br/blog/dbt-regulacao-emocional.html): Apresenta as quatro habilidades da DBT e como elas ajudam quem sente emoções muito intensas a recuperar equilíbrio.
 - [Você não é "demais": sobre a intensidade emocional](https://www.karolpsicologa.com.br/blog/voce-nao-e-demais.html): Desmistifica a ideia de que sentir com intensidade é um defeito, abordando a intensidade emocional como característica humana que pode ser cuidada.
+
+- [O peso de não se aceitar quando você tem Borderline](https://www.karolpsicologa.com.br/blog/auto-aceitacao-border.html): Explica por que a auto-aceitação é mais difícil no TPB devido à instabilidade de identidade, o papel do crítico interno e o que a aceitação radical na DBT significa na prática.
+- [Maternidade e Borderline: o que é difícil e o que é possível](https://www.karolpsicologa.com.br/blog/maternidade-com-borderline.html): Aborda os desafios específicos de mães com TPB, o ciclo de culpa materna, e habilidades DBT diretamente aplicáveis à maternidade.
+- [Por que confundem Borderline com autismo (TEA)?](https://www.karolpsicologa.com.br/blog/tpb-e-tea.html): Explica as semelhanças clínicas entre TPB e TEA, o fenômeno do mascaramento em mulheres autistas, e por que o diagnóstico correto orienta o tratamento adequado.
+- [Relacionamentos com Borderline: o que acontece por dentro](https://www.karolpsicologa.com.br/blog/relacionamentos-com-tpb.html): Descreve o ciclo de idealização e decepção, o medo de abandono no TPB e o que muda nos relacionamentos com tratamento DBT.
+- [TPB tem cura? O que a ciência diz sobre o tratamento](https://www.karolpsicologa.com.br/blog/tpb-tem-cura.html): Responde com base em evidências científicas a diferença entre cura e remissão no TPB, os dados do McLean Study e o que esperar do processo terapêutico com DBT.
 
 ## Notas éticas (CFP)
 
